@@ -1,0 +1,5 @@
+# Les chaines formatees inserent le resultat d'expressions entre accolades.
+nom = "Nova"
+reponse = 6 * 7
+print(f"Bonjour {nom} ! La reponse est {reponse}.")
+print(f"Des accolades s'affichent avec {{ et }}.")

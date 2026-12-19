@@ -1,0 +1,7 @@
+def main():
+    print("Dossier courant :", pwd())
+    print("Dossier personnel :", home())
+    print("Contenu du dossier :", ls())
+    print("Arborescence courte :")
+    print(tree(".", 1))
+    print("Exemple de chemin :", joinPath(pwd(), "mes_fichiers", "notes.txt"))

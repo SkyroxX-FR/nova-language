@@ -1,0 +1,5 @@
+import { addition } from "calculs"
+
+fn main() {
+    print(addition(19, 23))
+}

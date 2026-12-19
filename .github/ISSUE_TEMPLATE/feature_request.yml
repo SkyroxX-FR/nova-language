@@ -1,0 +1,24 @@
+name: Proposer une amélioration
+description: Suggérer une fonctionnalité pour Nova
+title: "[Idée] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Quel problème veux-tu résoudre ?
+      description: Explique le besoin avec un exemple concret.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Comment Nova pourrait aider ?
+      description: Décris le comportement ou la commande que tu imagines.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Autres idées envisagées
+      description: Facultatif.

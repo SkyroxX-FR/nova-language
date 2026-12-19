@@ -1,0 +1,6 @@
+import { addition } from "./calculs.nova"
+
+fn main() {
+    let resultat: number = addition(40, 2)
+    print("Résultat du module : " + str(resultat))
+}

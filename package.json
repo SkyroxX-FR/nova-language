@@ -1,0 +1,16 @@
+{
+  "name": "nova-language",
+  "version": "0.10.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Interpréteur expérimental du langage Nova, sans dépendance npm externe",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node nova.mjs",
+    "example": "node nova.mjs run examples/bonjour.nova",
+    "docs:commands": "node scripts/generate-command-doc.mjs"
+  }
+}

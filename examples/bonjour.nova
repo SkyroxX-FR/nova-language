@@ -1,0 +1,4 @@
+fn main() {
+    let nom = "Nova"
+    print("Bonjour, " + nom + " !")
+}

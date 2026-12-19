@@ -1,0 +1,20 @@
+# Dependencies and generated output
+node_modules/
+coverage/
+dist/
+build/
+*.log
+*.tmp
+*.bak
+
+# Windows and editor files
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble

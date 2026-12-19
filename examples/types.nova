@@ -1,0 +1,9 @@
+fn addition(a: number, b: number) -> number {
+    return a + b
+}
+
+fn main() {
+    let resultat: number = addition(20, 22)
+    let message: string = "Réponse : " + str(resultat)
+    print(message)
+}

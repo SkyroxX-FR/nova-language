@@ -1,0 +1,16 @@
+# Exemple Nova avec une syntaxe proche de Python
+import math
+from json import dumps as encoder
+
+def carre(nombre: int, coefficient: int = 1) -> int:
+    return nombre ** 2 * coefficient
+
+nombres = [1, 2, 3, 4, 5]
+carres = [carre(nombre) for nombre in nombres if nombre >= 2]
+
+for valeur in carres:
+    print(valeur, math.sqrt(valeur))
+
+personne = {"nom": "Nova", "actif": True}
+print(encoder(personne))
+print("  bonjour Nova  ".strip().upper())

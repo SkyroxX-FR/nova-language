@@ -1,0 +1,15 @@
+import math
+import statistics
+import collections
+import console
+from re import findAll as trouver_tous
+
+def main():
+    nombres = [3, 5, 5, 8, 13, 21]
+    print("Somme :", sum(nombres))
+    print("Moyenne :", statistics.mean(nombres))
+    print("Mediane :", statistics.median(nombres))
+    print("Racines :", [math.sqrt(nombre) for nombre in nombres])
+    print("Groupes :", collections.chunk(nombres, 2))
+    print("Sans doublons :", collections.unique(nombres))
+    console.log("Mots trouves :", trouver_tous("[A-Za-z]+", "Nova est pratique"))

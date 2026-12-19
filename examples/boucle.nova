@@ -1,0 +1,7 @@
+fn main() {
+    var compteur = 1
+    while (compteur <= 5) {
+        print("Tour " + str(compteur))
+        compteur = compteur + 1
+    }
+}

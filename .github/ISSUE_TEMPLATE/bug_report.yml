@@ -1,0 +1,43 @@
+name: Signaler un problème
+description: Décrire un bogue reproductible dans Nova
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Merci d’indiquer les versions et les étapes pour reproduire le problème. Retire toute information privée.
+  - type: input
+    id: nova-version
+    attributes:
+      label: Version de Nova
+      placeholder: "0.10.0"
+    validations:
+      required: true
+  - type: input
+    id: node-version
+    attributes:
+      label: Version de Node.js
+      placeholder: "node --version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire
+      description: Ajoute un exemple Nova minimal si possible.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Résultat attendu
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Résultat obtenu
+      render: text
+    validations:
+      required: true

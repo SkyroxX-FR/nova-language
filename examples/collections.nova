@@ -1,0 +1,15 @@
+fn main() {
+    let scores = [8, 12, 15, 19]
+    let grands = filter(scores, fn (score) { return score >= 12 })
+    print("Scores retenus : " + str(grands))
+    print("Total : " + str(sum(grands)))
+
+    let joueur = { nom: "Alex", points: 10 }
+    joueur.points = joueur.points + 5
+    print(joueur.nom + " a " + str(joueur.points) + " points")
+
+    print("Compteurs :")
+    for (let i in range(1, 4)) {
+        print(i)
+    }
+}

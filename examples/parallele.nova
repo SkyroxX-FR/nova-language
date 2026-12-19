@@ -1,0 +1,7 @@
+fn main() {
+    let nombres = range(1, 9)
+    let carres = parallelMap(nombres, fn (n: number) -> number {
+        return n * n
+    })
+    print(carres)
+}

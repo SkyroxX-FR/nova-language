@@ -1,0 +1,7 @@
+{
+  "name": "nova-exemples",
+  "version": "0.1.0",
+  "dependencies": {
+    "calculs": "./calculs.nova"
+  }
+}

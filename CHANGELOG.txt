@@ -1,0 +1,66 @@
+HISTORIQUE DES VERSIONS NOVA
+
+VERSION 0.10.0
+- Ajout d'un mode REPL de navigation avec :cd, :up, :pwd, :ls, :tree et :mkdir.
+- Ajout des fonctions cd/up/pwd, ls/tree, des operations de fichiers et des helpers de chemins.
+- Ajout d'outils globaux pour l'environnement, la plateforme, les coeurs, le hasard, les UUID et le hachage.
+- Ajout de nova shell, raccourci vers le REPL de Nova.
+- Ajout d'un exemple navigation.nova pour decouvrir pwd, ls, tree et les chemins.
+- Ajout des commandes directes nova cd, pwd, ls et tree.
+- Ajout de cd("-"), back() et :back pour alterner entre deux dossiers.
+
+VERSION 0.9.0
+- Ajout du fichier COMMANDES.txt avec la liste des fonctions, commandes, methodes et modules standard.
+- Ajout de nova commands pour afficher ou rechercher dans le guide depuis n'importe quel terminal.
+- Extension des fonctions integrees pour les calculs, statistiques, conversions et manipulation de texte.
+- Ajout des modules standard fs, re, statistics, url, crypto, string, collections, console et checks.
+- Ajout d'un exemple boite_a_outils.nova utilisant les nouveaux modules.
+- L'assistant de desinstallation confirme l'action, montre sa progression et preserve les fichiers personnels.
+- nova init cree maintenant un exemple de projet en syntaxe proche de Python.
+
+VERSION 0.8.0
+- Ajout des chaînes formatées avec f"... {expression} ..." et l’échappement des accolades avec {{ et }}.
+- Ajout d’un assistant d’installation graphique pour Windows, avec choix du dossier, PATH et raccourcis.
+- Ajout de l’entrée de désinstallation Windows et de la conservation des fichiers qui ne sont pas ceux de Nova.
+- Passage à Node.js 22 minimum pour s’appuyer sur une version encore maintenue.
+
+VERSION 0.7.0
+- Ajout de la commande nova examples pour trouver et lancer les exemples fournis depuis n'importe quel dossier.
+- Les chemins relatifs cherchent d'abord dans le dossier courant, puis dans le dossier d'installation de Nova.
+- L'installateur copie les exemples et ajoute proprement Nova au PATH utilisateur.
+
+VERSION 0.6.0
+- Ajout d'une syntaxe inspiree de Python avec blocs a indentation, def, if/elif/else, for et while.
+- Ajout des commentaires #, True/False/None, and/or/not, in, **, des affectations simples et composees.
+- Ajout des comprehensions de listes et des parametres de fonction par defaut.
+- Ajout des imports import module, import module as alias et from module import nom.
+- Ajout des modules standard math, json, random, time, path, os et sys.
+- Ajout de fonctions courantes et de methodes de listes, chaines et objets.
+- Le REPL accepte les blocs indentés.
+
+VERSION 0.5.0
+- Ajout du REPL, de -c, -m, init, fmt et doc.
+- La commande nova fichier.nova lance directement un programme.
+- Ajout des arguments de programme dans la liste args.
+
+VERSION 0.4.0
+- Ajout des annotations de types number, string, bool, null, list, object, any et void.
+- Les signatures de fonctions acceptent des types sur les parametres et le resultat; les types inférés sont verifies quand c'est possible.
+- Ajout des imports et exports locaux avec verification des modules et detection des cycles.
+- Ajout d'un gestionnaire de paquets local hors ligne et d'un fichier de verrouillage.
+- Ajout de parallelMap avec des workers qui utilisent les coeurs disponibles.
+- Ajout d'une generation C++17 et d'une commande pour compiler un sous-ensemble natif.
+
+VERSION 0.3.0
+- Le lanceur et la commande run verifient le programme avant execution.
+- Detection de noms inconnus, affectations immuables, arite incorrecte et instructions de controle mal placees.
+- Diagnostics d'execution avec emplacement lorsqu'il est connu.
+- Calculs stricts, verification des indices et fonctions texte/listes.
+
+VERSION 0.2.0
+- Objets, affectation dans les listes, boucles for, break et continue.
+- Fonctions anonymes, map, filter, fonctions JSON et fichiers texte.
+- Lanceur Windows avec menu et glisser-deposer.
+
+VERSION 0.1.0
+- Premier interpreteur avec variables, fonctions, conditions, boucles while et taches asynchrones.

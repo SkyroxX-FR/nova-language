@@ -1,0 +1,10 @@
+async fn attente(n) {
+    await sleep(250)
+    return "tâche " + str(n) + " terminée"
+}
+
+async fn main() {
+    print("Lancement de trois tâches en parallèle…")
+    let resultats = await all([attente(1), attente(2), attente(3)])
+    print(resultats)
+}
